@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狗爹和小桃做饭vlog_家常菜教程_下饭菜做法</title>
+<meta name="description" content="狗爹和小桃做饭vlog，记录父女俩每天的家常菜做法、下饭菜搭配与暖心厨房日常，附菜谱要点和避坑经验，适合新手照着做。">
+<meta name="keywords" content="狗爹和小桃做饭vlog,家常菜教程,下饭菜做法,父女做饭,厨房日常">
+<meta name="author" content="狗爹和小桃做饭vlog">
+<meta property="og:title" content="狗爹和小桃做饭vlog_家常菜教程_下饭菜做法">
+<meta property="og:description" content="父女俩每天一桌家常菜，记录做法、火候与翻车现场，附菜谱要点，新手也能跟着做。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2452d;
+  --brand-dark:#9a2f1c;
+  --brand-soft:#fdece6;
+  --ink:#2a2622;
+  --ink-soft:#5d564e;
+  --line:#e6ded6;
+  --bg:#fbf9f7;
+  --card:#ffffff;
+  --accent:#2f6f5e;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(42,38,34,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#e8763c);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;color:var(--ink);
+  flex-direction:column;align-items:center;justify-content:center;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand) inset}
+.header-cta{
+  padding:.5rem 1.05rem;border-radius:999px;background:var(--brand);color:#fff;
+  font-size:.9rem;font-weight:600;transition:.2s;border:1px solid var(--brand);
+  cursor:pointer;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 460px at 80% -10%,#ffe3d2 0%,rgba(255,227,210,0) 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2rem,6vw,4.2rem) 0 clamp(1.6rem,4vw,2.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+.hero h1{margin-bottom:.8rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:1.02rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:11px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(194,69,45,.28)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease}
+.hero-media:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);
+  padding:.6rem .9rem;border-radius:12px;font-size:.82rem;color:var(--ink-soft);
+  border:1px solid var(--line);max-width:72%;
+}
+.hero-badge strong{display:block;color:var(--ink);font-size:.92rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:.25s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#f0c9bd}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head h2{margin-bottom:.55rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.15em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+
+/* 视频卡片 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;cursor:pointer;transition:.2s;color:var(--ink-soft);
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid-video{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#efc3b6}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .55s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-dur{
+  position:absolute;right:10px;bottom:10px;background:rgba(42,38,34,.78);color:#fff;
+  font-size:.74rem;padding:.16rem .5rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap}
+.pill{background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.1rem .45rem;font-size:.76rem;font-weight:600}
+.actions{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.82rem;
+  padding:.34rem .78rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.faved{background:var(--accent);border-color:var(--accent);color:#fff}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 空状态提示 */
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 菜谱/做法 */
+.recipe-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:start}
+.recipe-list{display:grid;gap:1rem}
+.recipe-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:84px 1fr;gap:1rem;transition:.25s;
+}
+.recipe-item:hover{border-color:#efc3b6;box-shadow:var(--shadow)}
+.recipe-item img{width:84px;height:84px;object-fit:cover;border-radius:11px}
+.recipe-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.recipe-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.recipe-side{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:sticky;top:86px;
+}
+.recipe-side h3{margin-bottom:.8rem}
+.check-list li{
+  display:flex;gap:.55rem;font-size:.92rem;color:var(--ink-soft);padding:.4rem 0;
+  border-bottom:1px dashed var(--line);
+}
+.check-list li:last-child{border-bottom:none}
+.check-list li::before{content:"✓";color:var(--accent);font-weight:700}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:56em}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#fdf6f3}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .ic{flex:0 0 auto;color:var(--brand);font-size:1.2rem;transition:.25s;line-height:1}
+.faq.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.8rem;align-items:center}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:5/4;object-fit:cover}
+.about-text p{color:var(--ink-soft)}
+.quote{
+  border-left:3px solid var(--brand);padding:.2rem 0 .2rem 1rem;margin:1.1rem 0;
+  color:var(--ink);font-size:.98rem;
+}
+
+/* 动态时间线 */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.tl-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.tl-item .date{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+.tl-item h3{font-size:1rem;margin:.35rem 0 .4rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(140deg,#2f6f5e,#234f43);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-bottom:.4rem}
+.subscribe p{color:rgba(255,255,255,.78);margin:0;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;min-width:14rem;font-size:.92rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.6)}
+.sub-form input:focus{outline:2px solid #ffd9c9;outline-offset:1px}
+.sub-form button{
+  padding:.7rem 1.3rem;border-radius:10px;border:1px solid #fff;background:#fff;color:#234f43;
+  font-weight:700;cursor:pointer;font-size:.92rem;transition:.2s;
+}
+.sub-form button:hover{background:#ffd9c9;border-color:#ffd9c9}
+.sub-msg{font-size:.86rem;color:#ffd9c9;margin-top:.5rem;min-height:1.2em}
+
+/* 页脚 */
+.site-footer{background:#241f1b;color:#c9c1b8;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#c9c1b8;font-size:.9rem;display:block;padding:.2rem 0;transition:.2s}
+.site-footer a:hover{color:#ffb59c}
+.site-footer p{font-size:.9rem;color:#a79d93}
+.footer-bottom{
+  border-top:1px solid #3a332d;margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8d857c;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(194,69,45,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:rgba(42,38,34,.94);color:#fff;padding:.72rem 1.2rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;max-width:80vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-video{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-media{order:-1}
+  .recipe-layout{grid-template-columns:1fr}
+  .recipe-side{position:static}
+  .about-grid{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .header-inner{position:relative}
+  .grid-video{grid-template-columns:1fr}
+  .recipe-item{grid-template-columns:64px 1fr}
+  .recipe-item img{width:64px;height:64px}
+  .sub-form input{min-width:0;flex:1;width:100%}
+  .sub-form{width:100%}
+  .sub-form button{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1;justify-content:center}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">爹桃</span>
+      <span>狗爹和小桃做饭vlog</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#videos">视频合集</a>
+      <a href="#recipes">家常菜谱</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+      <a href="#news">厨房动态</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+    <button class="header-cta" id="shareTop">分享给我朋友</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">父女厨房 · 每日更新</span>
+          <h1>狗爹和小桃做饭vlog，把<em>一桌家常菜</em>做成日常</h1>
+          <p class="hero-lead">清晨的菜市场、傍晚的灶台和两个人的拌嘴，是这条频道里最稳定的三样东西。狗爹负责掌勺，小桃负责挑刺和试吃，一集一道下饭菜，火候、调味、翻车原因全部摊开讲。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#videos">看最新视频</a>
+            <a class="btn btn-ghost" href="#recipes">直接抄菜谱</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>318</b><span>已发布做饭vlog集数</span></div>
+            <div class="stat"><b>96</b><span>可复刻家常菜谱</span></div>
+            <div class="stat"><b>7年</b><span>持续记录厨房日常</span></div>
+            <div class="stat"><b>42万</b><span>灶台前的老朋友</span></div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1000&q=70" alt="狗爹和小桃做饭vlog中父女俩在厨房灶台前准备家常菜食材的场景" loading="eager" width="1000" height="750">
+          <figcaption class="hero-badge">
+            <strong>本周更新：一锅出的红烧茄子</strong>
+            从切配到收汁，全程不摆盘
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">VIDEO COLLECTION</span>
+        <h2>视频合集：按厨房场景挑着看</h2>
+        <p>狗爹和小桃做饭vlog的选题从来不是从网上的热门榜单里挑的，而是从当天买到的菜、冰箱里剩下的东西，以及小桃一句“爸今天想吃这个”开始的。下面用标签筛选，找你想看的那一类。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="视频标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="quick">快手菜</button>
+        <button class="chip" data-filter="rice">下饭菜</button>
+        <button class="chip" data-filter="soup">汤羹</button>
+        <button class="chip" data-filter="fail">翻车实录</button>
+        <button class="chip" data-filter="weekend">周末大菜</button>
+      </div>
+
+      <div class="grid-video" id="videoGrid">
+
+        <article class="card" data-tag="quick rice">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="狗爹和小桃做饭vlog里的番茄炒蛋配米饭，十五分钟快手家常菜" loading="lazy" width="800" height="500">
+            <span class="card-dur">08:12</span>
+          </div>
+          <div class="card-body">
+            <h3>十五分钟番茄炒蛋，糖放多少才算对</h3>
+            <p>小桃坚持要甜口，狗爹坚持要咸口，最后折中成“先咸后甜”。这集把鸡蛋的老嫩控制、番茄去皮的小动作都拍了特写。</p>
+            <div class="card-meta"><span class="pill">快手菜</span><span>第312集</span><span>12.1万播放</span></div>
+            <div class="actions">
+              <button class="act like" data-likes="1284">♥ 点赞 <span class="num">1284</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="rice">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=70" alt="狗爹和小桃做饭vlog中的红烧肉浇饭，经典下饭菜做法" loading="lazy" width="800" height="500">
+            <span class="card-dur">14:36</span>
+          </div>
+          <div class="card-body">
+            <h3>红烧肉不焯水行不行，一次说清</h3>
+            <p>这集争论最凶。狗爹先煎后炖，小桃用温度计盯着锅。结论写在最后三分钟：糖色先起后落，肥肉才不腻。</p>
+            <div class="card-meta"><span class="pill">下饭菜</span><span>第309集</span><span>18.7万播放</span></div>
+            <div class="actions">
+              <button class="act like" data-likes="2043">♥ 点赞 <span class="num">2043</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="soup">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" alt="狗爹和小桃做饭vlog里小火慢炖的冬瓜排骨汤" loading="lazy" width="800" height="500">
+            <span class="card-dur">11:05</span>
+          </div>
+          <div class="card-body">
+            <h3>冬瓜排骨汤，砂锅还是铁锅</h3>
+            <p>汤这件事最见耐心。狗爹守了四十分钟，小桃在客厅写作业，回来时汤刚好清亮。片尾附了时间轴，照着掐表就行。</p>
+            <div class="card-meta"><span class="pill">汤羹</span><span>第305集</span><span>9.8万播放</span></div>
+            <div class="actions">
+              <button class="act like" data-likes="876">♥ 点赞 <span class="num">876</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="fail quick">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="狗爹和小桃做饭vlog翻车实录，煎糊的鱼和冒烟的厨房" loading="lazy" width="800" height="500">
+            <span class="card-dur">09:44</span>
+          </div>
+          <div class="card-body">
+            <h3>翻车实录：一条鱼煎成了鱼皮碎片</h3>
+            <p>这集没有补救，原样放出来。小桃把锅温、油量、鱼身水分三处问题逐条标了出来，评论区反而说最有用。</p>
+            <div class="card-meta"><span class="pill">翻车实录</span><span>第301集</span><span>22.4万播放</span></div>
+            <div class="actions">
+              <button class="act like" data-likes="3310">♥ 点赞 <span class="num">3310</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="weekend rice">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=800&q=70" alt="狗爹和小桃做饭vlog周末大菜，蒸笼里的粉蒸肉" loading="lazy" width="800" height="500">
+            <span class="card-dur">17:21</span>
+          </div>
+          <div class="card-body">
+            <h3>周末蒸一笼粉蒸肉，米是现炒的</h3>
+            <p>米粉自己炒自己磨，狗爹说这是外婆那辈的做法。小桃负责把蒸笼边缘的火候盯着，两人配合得比平时安静。</p>
+            <div class="card-meta"><span class="pill">周末大菜</span><span>第298集</span><span>15.3万播放</span></div>
+            <div class="actions">
+              <button class="act like" data-likes="1920">♥ 点赞 <span class="num">1920</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="quick soup">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="狗爹和小桃做饭vlog里的紫菜蛋花汤，简单快手汤羹" loading="lazy" width="800" height="500">
+            <span class="card-dur">06:58</span>
+          </div>
+          <div class="card-body">
+            <h3>紫菜蛋花汤，蛋液到底什么时候下</h3>
+            <p>三分钟讲完的事，拍成六分钟是因为小桃把每种下锅时机的蛋花都拍下来了，最后选了她最喜欢的那一种。</p>
+            <div class="card-meta"><span class="pill">汤羹</span><span>第296集</span><span>7.6万播放</span></div>
+            <div class="actions">
+              <button class="act like" data-likes="612">♥ 点赞 <span class="num">612</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip">这个标签下暂时没有视频，换一个看看？</p>
+    </div>
+  </section>
+
+  <section id="recipes" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">HOME RECIPES</span>
+        <h2>家常菜谱：把视频里的火候写成字</h2>
+        <p>很多人看狗爹和小桃做饭vlog时说画面太快，我们就把常用的几道整理成文字版。菜谱只写必要动作，不写多余修辞，站在灶台前扫一眼就能用。</p>
+      </div>
+
+      <div class="recipe-layout">
+        <div class="recipe-list">
+
+          <article class="recipe-item">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=300&q=70" alt="家常红烧茄子的成品，狗爹和小桃做饭vlog常做的下饭菜" loading="lazy" width="84" height="84">
+            <div>
+              <h3>一锅出的红烧茄子</h3>
+              <p>茄子切滚刀块后先撒盐拌五分钟，挤掉自出的水再下锅，吸油量能少一半。小桃负责掐蒜末，狗爹把料汁提前兑好：生抽两勺、老抽半勺、糖小半勺、清水半碗，一次倒进去，中火收三分钟。</p>
+            </div>
+          </article>
+
+          <article class="recipe-item">
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=300&q=70" alt="手撕包菜的家常做法，脆嫩下饭的素菜" loading="lazy" width="84" height="84">
+            <div>
+              <h3>手撕包菜，火要大锅要热</h3>
+              <p>包菜不用刀，手撕的断面更容易挂味。锅烧到微微冒烟再下油，先放蒜片和干辣椒炝十秒，包菜下锅后全程大火翻，出锅前沿锅边淋一点醋，脆感就出来了。</p>
+            </div>
+          </article>
+
+          <article class="recipe-item">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=300&q=70" alt="番茄牛腩炖锅，炖菜类家常菜的成品展示" loading="lazy" width="84" height="84">
+            <div>
+              <h3>番茄牛腩，分两次投番茄</h3>
+              <p>第一次的番茄要炒到出沙，作为汤底；第二次的番茄在起锅前十分钟放，保留酸香和块状口感。牛腩先冷水下锅焯净血沫，转小火四十分钟，中途不加水。</p>
+            </div>
+          </article>
+
+          <article class="recipe-item">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=70" alt="凉拌黄瓜的做法，清爽凉菜配饭" loading="lazy" width="84" height="84">
+            <div>
+              <h3>拍黄瓜，盐杀水再调</h3>
+              <p>黄瓜拍裂比切片更入味。撒一撮盐静置十分钟，倒掉渗出的水，再放蒜末、生抽、香油和一点点糖。小桃的版本会多挤几滴柠檬，说这样配米饭不闷。</p>
+            </div>
+          </article>
+
+          <article class="recipe-item">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=70" alt="清炒时蔬，狗爹和小桃做饭vlog里的家常青菜" loading="lazy" width="84" height="84">
+            <div>
+              <h3>清炒时蔬，菜梗先下锅</h3>
+              <p>青菜切成梗叶两堆，梗先入锅炒二十秒再放叶子，避免叶子塌掉梗还生。盐在出锅前放，出水少，颜色也绿得久一些。</p>
+            </div>
+          </article>
+
+        </div>
+
+        <aside class="recipe-side">
+          <h3>跟做前先记三件事</h3>
+          <ul class="check-list">
+            <li>料汁提前兑好，下锅时只倒一次</li>
+            <li>炖菜中途不加水，加也只加开水</li>
+            <li>炒菜锅温不够，宁可等十秒</li>
+            <li>盐最后放，酱油先放</li>
+            <li>火候看声音，油声绵密说明温度够</li>
+          </ul>
+          <p style="font-size:.88rem;color:var(--ink-soft);margin:1rem 0 0">这些不是标准答案，是狗爹在三百多期里反复验证、也反复推翻的经验。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">QUESTIONS</span>
+        <h2>常见问题：新手最常卡在哪</h2>
+        <p>评论区里重复出现的疑问，这里集中回答。点开任意一条查看细节。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">狗爹和小桃做饭vlog适合完全的新手看吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>适合。频道从第二十集之后开始固定拍切配和火候特写，每道菜都会说清“什么时候能闻到香味”“什么时候该翻锅”。小桃在片尾会用自己的话复述一遍要点，比专业术语好懂。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">做家常菜一定要买很多调料吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不用。狗爹的灶台上常年只有生抽、老抽、盐、糖、料酒、醋这几样，偶尔加一点蚝油。很多菜好吃靠的是火候和食材新鲜度，不是调料数量。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">视频里的分量是几个人的？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>默认两人份，也就是狗爹和小桃一餐的量。如果家里人多，按人数加量时盐和酱油不要等比例加，先加七成，尝过再补。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">为什么有些菜谱写的步骤和视频不一样？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>因为会改。有些做法在录完之后又被狗爹推翻，文字版通常是更新的版本。视频和文字冲突时，以文字版为准，我们会在描述里注明。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">可以在哪里留言让狗爹做某道菜？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每集视频下方都开着点菜区。小桃每周会整理一次，把被提到最多的三道排进更新计划。家常菜、下饭菜、快手汤都在射程内，工程太大的大菜一般放到周末集。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="about-grid">
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="狗爹和小桃做饭vlog的拍摄厨房，灶台与调料架全景" loading="lazy" width="800" height="640">
+        </figure>
+        <div class="about-text">
+          <span class="tag">ABOUT US</span>
+          <h2>关于这个厨房</h2>
+          <p>狗爹和小桃做饭vlog开始于七年前的一个冬天。那时候小桃还在读小学，狗爹刚学会用手机拍视频，镜头晃得厉害，第一条视频里连锅都没拍全。</p>
+          <p>后来慢慢固定下来：每周至少三集，一集一道菜。狗爹负责看火，小桃负责试吃和挑毛病。频道里没有精致的摆盘，也不重修图，切菜切歪了、汤洒在灶台上，都留在画面里。</p>
+          <p>我们相信家常菜的门槛没有想象中高。知道什么时候下锅、什么时候翻、什么时候关火，大多数菜就能稳定做出来。这也是这个频道一直在讲的事情。</p>
+          <blockquote class="quote">“吃饭这件事，重要的不是吃什么，而是每天有人等着你一起坐下来。”——小桃在一次片尾说的。</blockquote>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-ghost" id="authorBtn">看看作者信息</button>
+            <a class="btn btn-primary" href="#subscribe">订阅更新提醒</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">KITCHEN NOTES</span>
+        <h2>厨房动态：最近在忙什么</h2>
+        <p>除了每周固定的做饭vlog，厨房里还有些别的事在发生。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="date">2026年11月28日</span>
+          <h3>冬季炖菜季开始</h3>
+          <p>第一批萝卜下了锅。这个冬天打算把炖菜做成一个小专题，从萝卜炖牛腩到土豆炖鸡，每周一道，同一锅具、同一火候，方便对比着学。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026年11月12日</span>
+          <h3>小桃接管了掌勺权</h3>
+          <p>一期“学生做菜”特别篇，全程由小桃操作，狗爹只在旁边提醒火候。成品是一盘青椒肉丝，比预期好得多，弹幕里都在问下次什么时候还来。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026年10月20日</span>
+          <h3>菜市场采访第二期</h3>
+          <p>跟拍了一上午的早市挑菜过程，讲怎么挑新鲜的排骨、怎么判断青菜老嫩。这条算是做饭vlog的补充课，看完做菜少走弯路。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026年10月3日</span>
+          <h3>三条旧视频被重新剪了</h3>
+          <p>把最早期的几条翻车视频重新剪成合集，补了字幕和要点提示。老观众说像翻自己的相册，新观众说终于看清了当初哪里出错。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅狗爹和小桃做饭vlog的更新</h2>
+          <p>每周二、四、六晚上八点更新，留个邮箱，新视频和文字版菜谱出来就提醒你。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="你的邮箱" aria-label="输入邮箱订阅更新" required>
+            <button type="submit">订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>狗爹和小桃做饭vlog</h4>
+        <p>一集一道家常菜，把做法、火候和翻车原因说清楚。父女俩的灶台日常，每周二、四、六更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#videos">视频合集</a>
+        <a href="#recipes">家常菜谱</a>
+        <a href="#faq">常见问题</a>
+        <a href="#about">关于我们</a>
+      </div>
+      <div>
+        <h4>菜的分类</h4>
+        <a href="#videos">快手菜</a>
+        <a href="#videos">下饭菜</a>
+        <a href="#videos">汤羹</a>
+        <a href="#videos">周末大菜</a>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <a href="#news">厨房动态</a>
+        <a href="#subscribe">订阅更新</a>
+        <button class="header-cta" id="shareFoot" style="margin-top:.5rem">复制分享链接</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 狗爹和小桃做饭vlog · 家常菜教程与下饭菜做法分享</span>
+      <span>记录每一顿普通的饭</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="toast" id="authorToast" role="dialog" aria-label="作者信息" style="max-width:22rem;text-align:left;line-height:1.7;padding:1rem 1.2rem"><strong>狗爹和小桃做饭vlog</strong><br>父女组合，狗爹掌勺七年，小桃从小学吃到高中。每周三次更新，超过三百集家常菜。所有菜谱保持现场原样，不补拍、不美化。</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 移动端导航折叠 */
+  var navToggle = $('#navToggle'), siteNav = $('#siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  $$('#siteNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = $$('#filters .chip');
+  var cards = $$('#videoGrid .card');
+  var emptyTip = $('#emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var tags = (card.getAttribute('data-tag')||'').split(' ');
+        var match = (f === 'all') || tags.indexOf(f) > -1;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  var authorToast = $('#authorToast'), authorTimer = null;
+  function showAuthor(){
+    authorToast.classList.add('show');
+    clearTimeout(authorTimer);
+    authorTimer = setTimeout(function(){ authorToast.classList.remove('show'); }, 4200);
+  }
+  var authorBtn = $('#authorBtn');
+  if(authorBtn) authorBtn.addEventListener('click', showAuthor);
+
+  /* 点赞 / 收藏 / 复制链接 */
+  $$('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'),10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，谢谢支持' : '已取消点赞');
+    });
+  });
+  $$('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，发给朋友一起看'); })
+      .catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，发给朋友一起看'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  $$('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+  var shareTop = $('#shareTop'), shareFoot = $('#shareFoot');
+  if(shareTop) shareTop.addEventListener('click', copyLink);
+  if(shareFoot) shareFoot.addEventListener('click', copyLink);
+
+  /* FAQ 展开折叠 */
+  $$('#faqList .faq').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = $('#subForm'), subEmail = $('#subEmail'), subMsg = $('#subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '邮箱格式好像不太对，再检查一下？';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一次更新会提醒你。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "狗爹和小桃做饭vlog",
+      "url": "https://example.com/dogdad-and-xiaotao-cooking",
+      "description": "记录父女俩每天的家常菜做法、下饭菜搭配与暖心厨房日常，附菜谱要点和避坑经验。",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "#brand"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "#brand",
+      "name": "狗爹和小桃做饭vlog",
+      "description": "父女组合的厨房内容品牌，每周三更，分享家常菜教程与下饭菜做法。",
+      "url": "https://example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "狗爹和小桃做饭vlog适合完全的新手看吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "适合。频道会拍切配和火候特写，并说清什么时候翻锅、什么时候关火，片尾还会复述要点。"}
+        },
+        {
+          "@type": "Question",
+          "name": "做家常菜一定要买很多调料吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不用。常用调料只有生抽、老抽、盐、糖、料酒、醋，好吃靠火候和食材新鲜度。"}
+        },
+        {
+          "@type": "Question",
+          "name": "视频里的分量是几个人的？",
+          "acceptedAnswer": {"@type": "Answer", "text": "默认两人份，人多时盐和酱油先加七成，尝过再补。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
